@@ -1,0 +1,6 @@
+{
+  "name": "8° ANO \"A\" ONLINE",
+  "description": "Uma plataforma completa para gestão escolar com controle de notas, atividades diárias, horário e painel administrativo.",
+  "requestFramePermissions": ["notifications"],
+  "majorCapabilities": []
+}
